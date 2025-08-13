@@ -77,8 +77,8 @@ while True:
     prev_kp = kp
     prev_des = des
 
-    # Salir con ESC
-    if cv2.waitKey(1) & 0xFF == 27:
+    key = cv2.waitKey(1) & 0xFF
+    if key == ord('q') or key == 27:
         break
 
 cap.release()
